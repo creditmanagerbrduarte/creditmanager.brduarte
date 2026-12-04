@@ -1,6 +1,6 @@
 {
-  "euribor12m": 3.322,
-  "data": "02/12/2026",
+  "euribor12m": 3.359,
+  "data": "03/12/2026",
   "fonte": "euribor-rates.eu",
   "spreads": {
     "ate60": 0.75,
