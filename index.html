@@ -199,6 +199,13 @@ body{background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg 
 @keyframes fall{to{transform:translate3d(30px,105vh,0)}}
 @media (prefers-reduced-motion:reduce){.snow{display:none}}
 @media (max-width:520px){.xmas svg{display:none}.xmas b{display:block;margin:0 0 2px}}
+.music{position:fixed;left:18px;bottom:18px;z-index:45;display:inline-flex;align-items:center;gap:10px;background:rgba(14,14,15,.92);border:1px solid #d8c49c;color:#e6d7b5;border-radius:999px;padding:12px 18px;font:600 .9rem Manrope,system-ui,sans-serif;cursor:pointer;backdrop-filter:blur(6px)}
+.music:hover{background:#1c1c1f}
+.music .eq{display:inline-flex;gap:2px;align-items:flex-end;height:14px}
+.music .eq i{width:3px;height:4px;background:#d8c49c;border-radius:1px}
+.music.on .eq i{animation:eq 0.9s ease-in-out infinite}
+.music.on .eq i:nth-child(2){animation-delay:.2s}.music.on .eq i:nth-child(3){animation-delay:.4s}
+@keyframes eq{50%{height:14px}}
 /* ===== fim NATAL ===== */
 </style>
 </head>
@@ -220,6 +227,7 @@ body{background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg 
 <!-- NATAL -->
 <div class="xmas" role="note"><div class="wrap"><svg width="34" height="40" viewBox="0 0 34 40" aria-hidden="true"><path d="M17 2l4 8h-2l6 9h-3l7 10H5l7-10H9l6-9h-2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M15 29h4v7h-4z" fill="currentColor"/><circle cx="14" cy="17" r="1.3" fill="currentColor"/><circle cx="20" cy="23" r="1.3" fill="currentColor"/><circle cx="16" cy="25" r="1.3" fill="currentColor"/></svg><p><b>Boas Festas!</b> Desejo-lhe um Feliz Natal e um Próspero Ano Novo, com muitos projetos concretizados em 2027. Conte comigo. <span style="color:var(--muted);white-space:nowrap">– Bruno Duarte</span></p><svg width="34" height="40" viewBox="0 0 34 40" aria-hidden="true"><path d="M17 2l4 8h-2l6 9h-3l7 10H5l7-10H9l6-9h-2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M15 29h4v7h-4z" fill="currentColor"/><circle cx="14" cy="17" r="1.3" fill="currentColor"/><circle cx="20" cy="23" r="1.3" fill="currentColor"/><circle cx="16" cy="25" r="1.3" fill="currentColor"/></svg></div></div>
 <div class="snow" aria-hidden="true"><i style="left:0%;animation-duration:9s;animation-delay:-0s;width:3.0px;height:3.0px"></i><i style="left:37%;animation-duration:16s;animation-delay:-3s;width:4.5px;height:4.5px"></i><i style="left:74%;animation-duration:14s;animation-delay:-6s;width:6.0px;height:6.0px"></i><i style="left:11%;animation-duration:12s;animation-delay:-9s;width:7.5px;height:7.5px"></i><i style="left:48%;animation-duration:10s;animation-delay:-1s;width:4.0px;height:4.0px"></i><i style="left:85%;animation-duration:17s;animation-delay:-4s;width:5.5px;height:5.5px"></i><i style="left:22%;animation-duration:15s;animation-delay:-7s;width:7.0px;height:7.0px"></i><i style="left:59%;animation-duration:13s;animation-delay:-10s;width:3.5px;height:3.5px"></i><i style="left:96%;animation-duration:11s;animation-delay:-2s;width:5.0px;height:5.0px"></i><i style="left:33%;animation-duration:9s;animation-delay:-5s;width:6.5px;height:6.5px"></i><i style="left:70%;animation-duration:16s;animation-delay:-8s;width:3.0px;height:3.0px"></i><i style="left:7%;animation-duration:14s;animation-delay:-0s;width:4.5px;height:4.5px"></i><i style="left:44%;animation-duration:12s;animation-delay:-3s;width:6.0px;height:6.0px"></i><i style="left:81%;animation-duration:10s;animation-delay:-6s;width:7.5px;height:7.5px"></i><i style="left:18%;animation-duration:17s;animation-delay:-9s;width:4.0px;height:4.0px"></i><i style="left:55%;animation-duration:15s;animation-delay:-1s;width:5.5px;height:5.5px"></i><i style="left:92%;animation-duration:13s;animation-delay:-4s;width:7.0px;height:7.0px"></i><i style="left:29%;animation-duration:11s;animation-delay:-7s;width:3.5px;height:3.5px"></i><i style="left:66%;animation-duration:9s;animation-delay:-10s;width:5.0px;height:5.0px"></i><i style="left:3%;animation-duration:16s;animation-delay:-2s;width:6.5px;height:6.5px"></i><i style="left:40%;animation-duration:14s;animation-delay:-5s;width:3.0px;height:3.0px"></i><i style="left:77%;animation-duration:12s;animation-delay:-8s;width:4.5px;height:4.5px"></i><i style="left:14%;animation-duration:10s;animation-delay:-0s;width:6.0px;height:6.0px"></i><i style="left:51%;animation-duration:17s;animation-delay:-3s;width:7.5px;height:7.5px"></i><i style="left:88%;animation-duration:15s;animation-delay:-6s;width:4.0px;height:4.0px"></i><i style="left:25%;animation-duration:13s;animation-delay:-9s;width:5.5px;height:5.5px"></i><i style="left:62%;animation-duration:11s;animation-delay:-1s;width:7.0px;height:7.0px"></i><i style="left:99%;animation-duration:9s;animation-delay:-4s;width:3.5px;height:3.5px"></i></div>
+<button class="music" id="xmas-music" type="button" aria-pressed="false"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><span id="xmas-music-label">Música de Natal</span></button>
 <!-- fim NATAL -->
 <main id="topo">
   <div class="hero">
@@ -654,6 +662,49 @@ body{background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg 
     form.style.display = 'none';
     document.getElementById('done').style.display = 'block';
   });
+})();
+</script>
+
+<script>
+/* ===== NATAL: "Noite Feliz" (Franz Gruber, 1818, domínio público), tocada pelo próprio navegador ===== */
+(function(){
+  var btn=document.getElementById('xmas-music'), label=document.getElementById('xmas-music-label');
+  if(!btn) return;
+  var N={C3:130.81,D3:146.83,E3:164.81,F3:174.61,G3:196,A3:220,B3:246.94,C4:261.63,D4:293.66,E4:329.63,F4:349.23,G4:392,A4:440,B4:493.88,C5:523.25,D5:587.33,E5:659.25,F5:698.46};
+  var mel=[['G4',3],['A4',1],['G4',2],['E4',6],['G4',3],['A4',1],['G4',2],['E4',6],['D5',4],['D5',2],['B4',6],['C5',4],['C5',2],['G4',6],
+    ['A4',4],['A4',2],['C5',3],['B4',1],['A4',2],['G4',3],['A4',1],['G4',2],['E4',6],
+    ['A4',4],['A4',2],['C5',3],['B4',1],['A4',2],['G4',3],['A4',1],['G4',2],['E4',6],
+    ['D5',4],['D5',2],['F5',3],['D5',1],['B4',2],['C5',6],['E5',6],
+    ['C5',3],['G4',1],['E4',2],['G4',3],['F4',1],['D4',2],['C4',12]];
+  var chords={C:['C3','G3','E4'],G:['G3','D4','B3'],F:['F3','C4','A3']};
+  var bars='CCCCGGCCFFCCFFCCGGCCCGCC'.split('');
+  var E8=0.32, ctx=null, master=null, timer=null, playing=false, next=0;
+  function bell(f,t,d,v){
+    var o=ctx.createOscillator(), o2=ctx.createOscillator(), g=ctx.createGain();
+    o.type='sine'; o.frequency.value=f; o2.type='sine'; o2.frequency.value=f*2;
+    var g2=ctx.createGain(); g2.gain.value=0.25; o2.connect(g2); g2.connect(g);
+    o.connect(g); g.connect(master);
+    g.gain.setValueAtTime(0.0001,t); g.gain.exponentialRampToValueAtTime(v,t+0.015);
+    g.gain.exponentialRampToValueAtTime(0.0001,t+Math.max(d,0.6)+0.6);
+    o.start(t); o2.start(t); o.stop(t+d+1.3); o2.stop(t+d+1.3);
+  }
+  function schedule(t0){
+    var t=t0;
+    mel.forEach(function(n){ bell(N[n[0]],t,n[1]*E8,0.22); t+=n[1]*E8; });
+    bars.forEach(function(c,i){ chords[c].forEach(function(n){ bell(N[n],t0+i*6*E8,6*E8,0.05); }); });
+    return t0+144*E8;
+  }
+  function loop(){ while(next<ctx.currentTime+2){ next=schedule(next)+E8*3; } timer=setTimeout(loop,1000); }
+  function start(){
+    if(!ctx){ ctx=new (window.AudioContext||window.webkitAudioContext)(); master=ctx.createGain(); master.gain.value=0.5; master.connect(ctx.destination); }
+    ctx.resume(); next=ctx.currentTime+0.1; loop(); playing=true;
+    btn.classList.add('on'); btn.setAttribute('aria-pressed','true'); label.textContent='Desligar música';
+  }
+  function stop(){
+    clearTimeout(timer); playing=false; if(ctx){ ctx.close(); ctx=null; }
+    btn.classList.remove('on'); btn.setAttribute('aria-pressed','false'); label.textContent='Música de Natal';
+  }
+  btn.addEventListener('click',function(){ playing?stop():start(); });
 })();
 </script>
 </body>
